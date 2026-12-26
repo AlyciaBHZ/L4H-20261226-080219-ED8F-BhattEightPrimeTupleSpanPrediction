@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261226-080219-ED8F-BhattEightPrimeTupleSpanPrediction",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "6e888a6ef46c17999fec1a2237f6eebdb064bf9400401cf12c358a634fdafc65",
+      "source": {
+        "revision": "cb2c265e4dccd0f7a9cb50d31422d355f44261ba",
+        "path": "README.md",
+        "sha256": "cc8264a45c6dc47b03ca88fc35f3d9a976c638686d5a3360da4e1ec5ceb17c7c",
+        "authors": [
+          "Jwalin Bhatt"
+        ],
+        "locator": "Jwalin Bhatt, OEIS A400690, revision twenty six, lines five and six, second sentence of the comment, prediction under the prime tuples conjecture.",
+        "prior_credit": "Jwalin Bhatt records the prediction from the Hardy and Littlewood prime tuples conjecture. Venkateshwar Reddy Jambula supplies the upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Arrange the primes in increasing order. For a positive integer $d$, split the list precisely at the gaps greater than $d$. Each maximal block is a cluster. Its span is its last prime minus its first, with span $0$ for a singleton. Number the clusters from $1$.\n\nAssume that every finite set of nonnegative integers omitting a residue class modulo each prime has arbitrarily large translates consisting entirely of primes. For $d=8$, there then exists a cluster after the first with span at least $188$.",
+          "title": "What the prime tuples conjecture predicts for the span of a later cluster",
+          "value": "This asks for the full predicted span under an explicit hypothesis, beyond merely exceeding the first span."
+        },
+        "zh": {
+          "statement": "把所有素数从小到大排列。给定正整数 $d$，恰在相邻素数之差大于 $d$ 的地方断开。每个极大连续段称为一簇，跨度为末尾素数减去开头素数。单个素数构成的簇跨度为 $0$。各簇从 $1$ 开始编号。\n\n假设每个有限非负整数集只要对每个素数取模都至少缺一个剩余类，就能平移任意远而使所有元素都是素数。取 $d=8$，那么首簇之后至少有一簇的跨度不小于 $188$。",
+          "title": "素数元组猜想对后续素数簇跨度的预测",
+          "value": "这里在明确假设下要求达到预测的跨度，比超过首簇的要求更强。"
+        }
+      }
+    }
+  }
 }
