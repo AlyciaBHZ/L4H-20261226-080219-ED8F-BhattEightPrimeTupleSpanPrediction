@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "6e888a6ef46c17999fec1a2237f6eebdb064bf9400401cf12c358a634fdafc65",
-      "source": {
-        "revision": "cb2c265e4dccd0f7a9cb50d31422d355f44261ba",
-        "path": "README.md",
-        "sha256": "cc8264a45c6dc47b03ca88fc35f3d9a976c638686d5a3360da4e1ec5ceb17c7c",
-        "authors": [
-          "Jwalin Bhatt"
-        ],
-        "locator": "Jwalin Bhatt, OEIS A400690, revision twenty six, lines five and six, second sentence of the comment, prediction under the prime tuples conjecture.",
-        "prior_credit": "Jwalin Bhatt records the prediction from the Hardy and Littlewood prime tuples conjecture. Venkateshwar Reddy Jambula supplies the upper bound."
-      },
       "reading": {
         "en": {
           "statement": "Arrange the primes in increasing order. For a positive integer $d$, split the list precisely at the gaps greater than $d$. Each maximal block is a cluster. Its span is its last prime minus its first, with span $0$ for a singleton. Number the clusters from $1$.\n\nAssume that every finite set of nonnegative integers omitting a residue class modulo each prime has arbitrarily large translates consisting entirely of primes. For $d=8$, there then exists a cluster after the first with span at least $188$.",
@@ -35,7 +23,43 @@
           "title": "素数元组猜想对后续素数簇跨度的预测",
           "value": "这里在明确假设下要求达到预测的跨度，比超过首簇的要求更强。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The bound is inclusive. The assertion asks for one later cluster and does not assume primality of the translated offsets without the stated hypothesis.",
+        "correspondence": {
+          "conclusion": "A later cluster at gap limit eight has span at least one hundred and eighty eight.",
+          "correspondence": "Lists enumerate finite sets of offsets. Repetitions and order change neither residue omissions nor primality of translates. The translation bound ranges over all natural numbers. A positive starting index with the preceding gap condition excludes the first cluster. The final inequality compares the endpoints.",
+          "definitions": "Primes are indexed from zero. A cluster is a nonempty run of consecutive primes with each internal gap at most the chosen limit. A larger gap on either side or the start of the list makes the block maximal. The span is the last prime minus the first.",
+          "hypotheses": "The prime tuples conjecture for finite sets of natural offsets.",
+          "reviewer": "site-review-rm6VRfQ5Nol9eKy-jHKsmtzhsCMvlYFGrkik4n7quPM",
+          "scope": "The bound is inclusive. The assertion asks for one later cluster and does not assume primality of the translated offsets without the stated hypothesis.",
+          "source_statement": "Arrange the primes in increasing order. For a positive integer $d$, split the list precisely at the gaps greater than $d$. Each maximal block is a cluster. Its span is its last prime minus its first, with span $0$ for a singleton. Number the clusters from $1$.\n\nAssume that every finite set of nonnegative integers omitting a residue class modulo each prime has arbitrarily large translates consisting entirely of primes. For $d=8$, there then exists a cluster after the first with span at least $188$."
+        },
+        "dependencies": "Mathlib natural primes, increasing prime enumeration, finite sums, list indexing and order.",
+        "domains": "Primes are indexed from zero. A cluster is a nonempty run of consecutive primes with each internal gap at most the chosen limit. A larger gap on either side or the start of the list makes the block maximal. The span is the last prime minus the first.",
+        "evidence": {
+          "audit_sha256": "7c280314f7dac60217d8ccb582d2798a1999f60894436e1b69fcfbc7b7846593",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ab1f6051793d2cab70d6c58b97ccab9725404114b6ffa8ed7ae3842164e1144a"
+        },
+        "nonvacuity": "The first cluster contains thirty primes. The prime two hundred and eleven is isolated by gaps of twelve on both sides.",
+        "preparer": "site-publication-cb2c265e4dccd0f7a9cb50d31422d355f44261ba",
+        "reviewer": "site-review-rm6VRfQ5Nol9eKy-jHKsmtzhsCMvlYFGrkik4n7quPM",
+        "source_sha256": "cc8264a45c6dc47b03ca88fc35f3d9a976c638686d5a3360da4e1ec5ceb17c7c",
+        "target_digest": "6e888a6ef46c17999fec1a2237f6eebdb064bf9400401cf12c358a634fdafc65"
+      },
+      "source": {
+        "authors": [
+          "Jwalin Bhatt"
+        ],
+        "locator": "Jwalin Bhatt, OEIS A400690, revision twenty six, lines five and six, second sentence of the comment, prediction under the prime tuples conjecture.",
+        "path": "README.md",
+        "prior_credit": "Jwalin Bhatt records the prediction from the Hardy and Littlewood prime tuples conjecture. Venkateshwar Reddy Jambula supplies the upper bound.",
+        "revision": "cb2c265e4dccd0f7a9cb50d31422d355f44261ba",
+        "sha256": "cc8264a45c6dc47b03ca88fc35f3d9a976c638686d5a3360da4e1ec5ceb17c7c"
+      },
+      "state": "ready",
+      "target_digest": "6e888a6ef46c17999fec1a2237f6eebdb064bf9400401cf12c358a634fdafc65"
     }
   }
 }
